@@ -1,0 +1,15 @@
+// lateralus-press-kit/main.ltl
+//
+// Press kit — screenshots, headlines, boilerplate copy.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-press-kit v0.1.0")
+    io::println("Press kit — screenshots, headlines, boilerplate copy.")
+    0
+}
